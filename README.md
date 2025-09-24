@@ -60,5 +60,5 @@ It allows you to:
 ---
 
 ## 👨‍💻 Author
-- **Your Name**  
+- **MOHAMED SHEBEEB**  
 - Created for learning & practice with Python + MySQL 🚀
